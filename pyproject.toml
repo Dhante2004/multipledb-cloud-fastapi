@@ -1,0 +1,29 @@
+[project]
+name = "fastapi-social-multidb"
+version = "0.1.0"
+description = "Beginner-friendly FastAPI social media backend using 5 cloud databases"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110.0",
+  "pydantic[email]>=2.0.0",
+  "uvicorn[standard]>=0.27.0",
+  "python-dotenv>=1.0.1",
+  "certifi>=2024.0.0",
+
+  # DB libs (we will use these later)
+  "psycopg2-binary>=2.9.9",
+  "pymongo>=4.6.3",
+  "redis>=5.0.3",
+  "neo4j>=5.17.0",
+  "SQLAlchemy>=2.0.27",
+  "PyMySQL>=1.1.0",
+
+  # tests
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.23.5",
+  "httpx>=0.27.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

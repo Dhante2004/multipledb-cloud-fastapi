@@ -1,0 +1,6 @@
+.venv
+build
+fastapi_social_multidb.egg-info
+
+.env
+.env.example
